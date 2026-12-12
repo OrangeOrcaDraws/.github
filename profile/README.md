@@ -18,3 +18,7 @@
 - **Zero prompt tokens** — All animations, hooks, quota, and context meters stay local and never touch your model context.
 - **Original 2D art** — Hand-crafted character animations across the LLM-chan universe.
 - **Free & MIT-licensed code** — Easy to install, customize with your own quotes, or extend with new poses.
+
+## Credits
+
+LLM-chan character concepts are inspired by ZipZipPipe & the open LLM-chan community (CC BY-NC-SA 4.0).
