@@ -1,7 +1,7 @@
 <h1 align="center">Orange Orca · LLM-chan Companions</h1>
 
 <p align="center">
-  Open-source 2D anime coding companions and desktop pets for AI coding tools.<br />
+  Open-source anime companions for chat and desktop pets for coding tools.<br />
   Character art, comics, and updates on <a href="https://x.com/OrangeOrcaDraws">@OrangeOrcaDraws</a>.
 </p>
 
@@ -9,15 +9,17 @@
 
 | Companion | Platform | Highlights |
 | --- | --- | --- |
-| **[Gemini-chan](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** | Google Antigravity | Native sidebar + Electron desktop pet, 29 VP9 WebM animations, live Model Quota & Context (CTX) dual rings, rings-only mode, EN/中文/日本語, Feather Wand & Yarn Ball toys. |
+| **[Gemini-chan Companion](https://github.com/OrangeOrcaDraws/gemini-chan-companion)** | Telegram or Discord | Chat with Gemini-chan on your phone. She remembers past conversations, can message you first, and reacts to photos, GIFs, stickers and short videos. [Get started](https://github.com/OrangeOrcaDraws/gemini-chan-companion#readme) |
+| **[Gemini-chan Desktop Pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** | Google Antigravity | Native sidebar + Electron desktop pet, 29 VP9 WebM animations, live Model Quota & Context (CTX) dual rings, rings-only mode, EN/中文/日本語, Feather Wand & Yarn Ball toys. |
 | **[GPT-chan](https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet)** | Codex Desktop | Custom animated pet for Codex Desktop with 9 animated states and 16 gaze directions. |
 | **[dsh-pet](https://github.com/OrangeOrcaDraws/dsh-pet)** | DeepSeek Harness | DeepSeek-chan desktop companion and harness status animations. |
 
 ## Design Philosophy
 
-- **Zero prompt tokens** — All animations, hooks, quota, and context meters stay local and never touch your model context.
+- **Chat companion** — Keep your computer awake and online. Each installation connects to one chat platform at a time. Chats use your Antigravity quota or Gemini API allowance. Memory stays on your computer, and relevant context is sent to the model.
+- **Desktop pets** — Animations and status displays run locally without using prompt tokens.
 - **Original 2D art** — Hand-crafted character animations across the LLM-chan universe.
-- **Free & MIT-licensed code** — Easy to install, customize with your own quotes, or extend with new poses.
+- **Open-source code** — See each repository for its code and artwork licenses.
 
 ## Credits
 
