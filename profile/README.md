@@ -9,7 +9,7 @@
 
 | Project | Platform | Highlights |
 | --- | --- | --- |
-| **[Gemini-chan & Claude-chan](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** | Google Antigravity | Switch companions with your model. Track context, quotas, estimated API costs and cache savings in the sidebar, or keep the floating pet and rings on your desktop. [Download v2.0.0](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/releases/tag/v2.0.0) |
+| **[Gemini-chan & Claude-chan](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** | Google Antigravity | Choose either pet in the sidebar or on your desktop, or let them high-five when you switch models. Track quotas, context, API estimates and cache savings. [Watch the 54-second demo](https://x.com/OrangeOrcaDraws/status/2133926590837092696) · [Download v2.0.0](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/releases/tag/v2.0.0) |
 | **[Gemini-chan Companion](https://github.com/OrangeOrcaDraws/gemini-chan-companion)** | Telegram or Discord | Chat with Gemini-chan on your phone. She remembers past conversations, can message you first, and reacts to photos, GIFs, stickers and short videos. [Get started](https://github.com/OrangeOrcaDraws/gemini-chan-companion#readme) |
 | **[dsh-pet](https://github.com/OrangeOrcaDraws/dsh-pet)** | DeepSeek Harness | DeepSeek-chan desktop companion and harness status animations. |
 | **[GPT-chan](https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet)** | Codex Desktop | Custom animated pet for Codex Desktop with 9 animated states and 16 gaze directions. |
