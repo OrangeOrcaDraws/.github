@@ -18,6 +18,8 @@
 
 | Project | Platform | Highlights |
 | --- | --- | --- |
+| **[vibeBTI](https://github.com/OrangeOrcaDraws/vibeBTI)** | 8 coding tools | Get an illustrated personality card and a playful roast from your coding chats. [Download v0.2.4](https://github.com/OrangeOrcaDraws/vibeBTI/releases/tag/v0.2.4) |
+| **[Token Mart](https://github.com/OrangeOrcaDraws/token-mart)** | 6 coding tools | Turn local usage logs into a receipt, coding journal or late-night timesheet. [Download v4.5](https://github.com/OrangeOrcaDraws/token-mart/releases/tag/v4.5) |
 | **[xqc-ify](https://github.com/OrangeOrcaDraws/xqc-ify)** | Antigravity / Claude Code / Codex | Parody Agent Skill that turns calm, polite prompts into chaotic xQc livestream swarm rants — then delivers rock-solid engineering work (wallet-safe by default). |
 
 ## Design Philosophy
