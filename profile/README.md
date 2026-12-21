@@ -20,6 +20,8 @@
 | --- | --- | --- |
 | **[xqc-ify](https://github.com/OrangeOrcaDraws/xqc-ify)** | Antigravity / Claude Code / Codex | Parody Agent Skill that turns calm, polite prompts into chaotic xQc livestream swarm rants — then delivers rock-solid engineering work (wallet-safe by default). |
 
+| **[vibeBTI](https://github.com/OrangeOrcaDraws/vibeBTI)** | Codex / Claude Code / Cursor / Gemini CLI / Antigravity and more | Turn coding chat history into illustrated personality cards, with seven language options. |
+
 ## Design Philosophy
 
 - **Chat companion** — Keep your computer awake and online. Each installation connects to one chat platform at a time. Chats use your Antigravity quota or Gemini API allowance. Memory stays on your computer, and relevant context is sent to the model.
