@@ -21,6 +21,7 @@
 | **[Gemini-chan Elements](https://github.com/OrangeOrcaDraws/gemini-chan-theme)** | Google Antigravity | Carbon, Neon & Helium animated UI theme trilogy for Google Antigravity with 2K live Home wallpapers, orbital Chat backgrounds, and auto-synced Gemini-chan pet palettes. |
 | **[xqc-ify](https://github.com/OrangeOrcaDraws/xqc-ify)** | Antigravity / Claude Code / Codex | Parody Agent Skill that turns calm, polite prompts into chaotic xQc livestream swarm rants — then delivers rock-solid engineering work (wallet-safe by default). |
 | **[vibeBTI](https://github.com/OrangeOrcaDraws/vibeBTI)** | Codex / Claude Code / Cursor / Gemini CLI / Antigravity and more | Turn coding chat history into illustrated personality cards, with seven language options. |
+| **[Token Mart](https://github.com/OrangeOrcaDraws/token-mart)** | Codex / Claude Code / Antigravity / DeepSeek Harness / Gemini CLI / Pi | Turn local coding agent usage logs into convenience store receipts, coding journals, or night shift tickets in 7 languages. [Download v4.6](https://github.com/OrangeOrcaDraws/token-mart/releases/tag/v4.6) |
 
 ## Design Philosophy
 
