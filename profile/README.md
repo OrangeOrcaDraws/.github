@@ -5,6 +5,10 @@
   Character art, comics, and updates on <a href="https://x.com/OrangeOrcaDraws">@OrangeOrcaDraws</a>.
 </p>
 
+## Character Art
+
+**[LLM Girls — Fine Lines & Flat Colors](https://github.com/OrangeOrcaDraws/llm-girls)** · Character reference sheets and illustrated design notes.
+
 ## Companions & Pets
 
 | Project | Platform | Highlights |
