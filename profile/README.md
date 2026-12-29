@@ -24,7 +24,7 @@ The AI world through their eyes.
 | --- | --- | --- |
 | **[Gemini-chan & Claude-chan](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet)** | Google Antigravity | Switch between Gemini-chan and Claude-chan on your desktop or in the sidebar. They high-five when you switch models. [Watch the demo](https://x.com/OrangeOrcaDraws/status/2133926590837092696) · [Download v2.1.0](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/releases/tag/v2.1.0) |
 | **[GPT-chan](https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet)** | Codex Desktop | A desktop pet with nine animated states and 16 gaze directions. |
-| **[Gemini-chan Elements](https://github.com/OrangeOrcaDraws/gemini-chan-theme)** | Google Antigravity | Three animated themes for Antigravity. Carbon, Neon and Helium each pair live wallpapers with matching Gemini-chan colors. |
+| **[Gemini-chan Elements](https://github.com/OrangeOrcaDraws/gemini-chan-theme)** | Google Antigravity | Four animated themes for Antigravity. Oxygen, Carbon, Neon and Helium each pair live wallpapers with matching Gemini-chan colors. |
 | **[Gemini-chan Companion](https://github.com/OrangeOrcaDraws/gemini-chan-companion)** | Telegram / Discord | Chat with Gemini-chan on Telegram or Discord. She remembers past conversations and reacts to photos, GIFs and short videos. [Get started](https://github.com/OrangeOrcaDraws/gemini-chan-companion#readme) |
 
 ## Open-Source Tools
